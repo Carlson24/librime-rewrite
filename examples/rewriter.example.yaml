@@ -1,0 +1,14 @@
+engine:
+  filters:
+    - rewriter@emoji
+
+emoji:
+  option: emoji
+  mode: derive
+  # 将 emoji.example.txt 复制到共享或用户数据目录后使用其相对路径。
+  files:
+    - emoji.txt
+
+# 多阶段预设示例：
+# s2t:
+#   preset: s2t
